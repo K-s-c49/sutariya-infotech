@@ -1,0 +1,46 @@
+.custom-banner {
+ background-color: #061a3c;
+  height: 35vh; /* shorter height so banner sits closer to navbar */
+  display: flex;
+  justify-content: center;
+  align-items: center; /* keeps content centered vertically */
+  position: relative;
+  color: white;
+  padding-top: 20px; /* reduces space under navbar */
+}
+
+.custom-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #061a3c;
+}
+
+.custom-banner .container {
+  position: relative;
+  z-index: 2;
+}
+
+.custom-banner-heading {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-top: 0; /* Removes extra top spacing */
+}
+
+.custom-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+  color: #f8f9fa;
+}
+
+.custom-breadcrumb-link {
+  color: #f1f1f1;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.custom-breadcrumb-link:hover {
+  color: #ffc107;
+}
+
+.custom-breadcrumb-active {
+  color: #ddd;
+}

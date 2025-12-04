@@ -1,0 +1,78 @@
+.hero-section {
+  background: linear-gradient(115deg, #061a3c 40%, #ffffff 40%);
+  padding-top: 8rem !important;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 6rem;
+}
+
+/* Image */
+.hero-image {
+  max-width: 500px;
+  height: auto;
+}
+
+/* Text Color */
+.hero-section h1,
+.hero-section p {
+  color: #0a0a0a;
+}
+
+/* BUTTON */
+.contact-btn {
+  background: linear-gradient(135deg, #0b1736, #3c6ea8);
+  color: #ffffff !important;
+  padding: 12px 28px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+/* Hover Effect */
+.contact-btn:hover {
+  background: linear-gradient(135deg, #122150, #4a82c5);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  color: #ffffff !important;
+}
+
+/* RESPONSIVE SCREEN FIXES */
+@media (max-width: 991px) {
+  .hero-section {
+    text-align: center;
+    background: #ffffff;
+    padding-top: 4rem !important;
+  }
+
+  .hero {
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 4rem;
+  }
+
+  .hero-image {
+    max-width: 75%;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-image {
+    max-width: 85%;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}

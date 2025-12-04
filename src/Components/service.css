@@ -1,0 +1,162 @@
+/* ----------------- BASE SECTION ----------------- */
+.svc-section {
+  padding: 70px 0;
+  background: #ffffff;
+  color: #111827;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.svc-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+/* ----------------- HEADER ----------------- */
+.svc-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.svc-tagline {
+  display: inline-block;
+  padding: 10px 22px;
+  background: #f4e9ff;
+  color: #5a00a4;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.svc-title {
+  margin-top: 12px;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+/* ----------------- GRID ----------------- */
+.svc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 38px;
+  justify-items: center; /* center cards within each column */
+}
+
+/* ----------------- CARD ----------------- */
+.svc-card {
+  text-align: center;
+  padding: 0 12px;
+  width: 100%;
+  max-width: 340px;      /* keeps all cards a nice centered width */
+}
+
+.svc-icon {
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.svc-icon img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.svc-card-title {
+  margin-bottom: 10px;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.svc-card-text {
+  color: #4b5563;
+  line-height: 1.6;
+  font-size: 0.92rem;
+  margin-bottom: 16px;
+}
+
+/* ----------------- LINKS ----------------- */
+.svc-link {
+  color: #111827;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.svc-link i {
+  transition: 0.25s ease;
+}
+
+.svc-link:hover i {
+  transform: translateX(4px);
+}
+
+/* ----------------- BUTTON ----------------- */
+.svc-btn-wrap {
+  margin-top: 45px;
+  display: flex;
+  justify-content: center;
+}
+
+.svc-btn {
+  padding: 12px 28px;
+  background: #0e244a;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 2px solid transparent;
+  transition: 0.3s ease;
+}
+
+.svc-btn:hover {
+  background: #122d5e;
+  border-color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ----------------- RESPONSIVE ----------------- */
+
+/* Tablets – 2 columns */
+@media (max-width: 768px) {
+  .svc-title {
+    font-size: 1.8rem;
+  }
+
+  .svc-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* Mobile – 1 column */
+@media (max-width: 576px) {
+  .svc-section {
+    padding: 55px 0;
+  }
+
+  .svc-title {
+    font-size: 1.6rem;
+  }
+
+  .svc-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .svc-icon img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .svc-card-text {
+    font-size: 0.95rem;
+  }
+}

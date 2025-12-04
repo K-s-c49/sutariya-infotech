@@ -1,0 +1,151 @@
+/* ================= ABOUT SECTION MAIN ================= */
+.about-section {
+  background: #fff;
+  padding: 4rem 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* Bootstrap Container Fix */
+.about-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+/* ================= IMAGE SIDE ================= */
+.about-media {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.about-bg-shape {
+  position: absolute;
+  inset: 0;
+  border-radius: 40% 60% 55% 45%;
+  background: #f3f2ff;
+  opacity: 0.9;
+  transform: translate(-14px, 22px);
+  z-index: 1;
+}
+
+.about-image-wrapper {
+  position: relative;
+  z-index: 2;
+  border-radius: 24px;
+  overflow: hidden;
+  width: 100%;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+.about-image {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Play Button */
+.about-play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(55px, 6vw, 80px);
+  height: clamp(55px, 6vw, 80px);
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(18px, 3vw, 28px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.about-play-btn:hover {
+  background: #122d5e;
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+/* ================= TEXT SIDE ================= */
+.about-content {
+  max-width: 580px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-subtitle {
+  font-size: clamp(0.75rem, 1.5vw, 1rem);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.about-title {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.about-text {
+  font-size: clamp(0.9rem, 1.4vw, 1.1rem);
+  line-height: 1.75;
+  margin-bottom: 12px;
+}
+
+.contact-btn {
+  background: linear-gradient(135deg, #0b1736, #3c6ea8);
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 10px;
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s ease-in-out;
+}
+
+.contact-btn:hover {
+  background: #122150;
+  transform: translateY(-2px);
+}
+
+/* ================= TABLET (SIDE BY SIDE) ================= */
+@media (min-width: 768px) {
+  .about-wrapper {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+
+  .about-content {
+    text-align: left;
+  }
+}
+
+/* ================= LARGE SCREENS ================= */
+@media (min-width: 1200px) {
+  .about-title {
+    font-size: 2.6rem;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+@media (max-width: 576px) {
+  .about-section {
+    padding: 3rem 1rem;
+  }
+
+  .about-image-wrapper {
+    border-radius: 16px;
+  }
+
+  .about-play-btn {
+    width: 55px;
+    height: 55px;
+    font-size: 20px;
+  }
+}

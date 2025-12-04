@@ -1,0 +1,54 @@
+/* Global reset & base typography */
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  font-family: "Poppins", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Shared layout helpers for all sections */
+.global-section {
+  padding: 70px 0;
+}
+
+.global-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Tighter spacing on tablets */
+@media (max-width: 992px) {
+  .global-section {
+    padding: 60px 0;
+  }
+}
+
+/* Comfortable spacing on small phones */
+@media (max-width: 576px) {
+  .global-section {
+    padding: 45px 0;
+  }
+
+  .global-inner {
+    padding: 0 12px;
+  }
+}
+

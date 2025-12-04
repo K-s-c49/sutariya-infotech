@@ -1,0 +1,48 @@
+.scroll-top-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #061a3c;
+  color: #fff;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+  z-index: 999999;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: 0.35s ease-in-out;
+}
+
+/* Button visible */
+.scroll-top-btn.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Hover effect */
+.scroll-top-btn:hover {
+  background: #0c2a6f;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 576px) {
+  .scroll-top-btn {
+    width: 42px;
+    height: 42px;
+    bottom: 18px;
+    right: 18px;
+    font-size: 18px;
+  }
+}

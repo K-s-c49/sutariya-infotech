@@ -1,0 +1,220 @@
+/* --------------------------- */
+/* HEADER FIXED                */
+/* --------------------------- */
+.nav-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 99999;
+  background: #061a3c;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+.nav-wrapper {
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+  padding: 12px 20px;
+}
+
+/* --------------------------- */
+/* NAV BAR                     */
+/* --------------------------- */
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo img {
+  width: 150px;
+  height: auto;
+}
+
+/* --------------------------- */
+/* RIGHT SIDE                  */
+/* --------------------------- */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* --------------------------- */
+/* MENU (DESKTOP)              */
+/* --------------------------- */
+.nav-menu-box {
+  display: flex;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-menu li a {
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  padding-bottom: 4px;
+  position: relative;
+}
+
+/* underline animation */
+.nav-menu li a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  background: #fff;
+  transform: translateX(-50%);
+  transition: width .25s ease;
+}
+
+.nav-menu li a:hover::after {
+  width: 100%;
+}
+
+/* --------------------------- */
+/* ACTION BUTTONS              */
+/* --------------------------- */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-search-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+}
+
+.nav-quote-btn {
+  padding: 8px 18px;
+  background: #061a3c;
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+  color: #fff;
+  text-decoration: none;
+  transition: .3s ease;
+}
+
+.nav-quote-btn:hover {
+  background: #fff;
+  color: #061a3c;
+}
+
+/* --------------------------- */
+/* HAMBURGER                   */
+/* --------------------------- */
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-toggle span {
+  width: 26px;
+  height: 3px;
+  background: #fff;
+  transition: .3s;
+}
+
+/* Active hamburger animation */
+.nav-toggle.open span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.nav-toggle.open span:nth-child(2) {
+  opacity: 0;
+}
+.nav-toggle.open span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* --------------------------- */
+/* RESPONSIVE (991px)          */
+/* --------------------------- */
+@media (max-width: 991px) {
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-right {
+    gap: 10px;
+  }
+
+  .nav-menu-box {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    background: #061a3c;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .35s ease;
+    border-top: 1px solid #222;
+    align-items: center;
+  }
+
+  .nav-menu-box.active {
+    max-height: 350px;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    gap: 15px;
+    padding: 20px 0;
+  }
+
+  .nav-menu li a {
+    padding: 10px 0;
+  }
+
+  .nav-logo img {
+    width: 120px;
+  }
+
+  .nav-toggle span {
+    width: 24px;
+  }
+}
+
+/* --------------------------- */
+/* SMALL PHONES (576px)        */
+/* --------------------------- */
+@media (max-width: 576px) {
+  .nav-logo img {
+    width: 100px;
+  }
+
+  .nav-right {
+    gap: 6px;
+  }
+
+  .nav-toggle {
+    width: 36px;
+    height: 36px;
+  }
+
+  .nav-toggle span {
+    width: 22px;
+  }
+}
